@@ -8,7 +8,7 @@ import oniLogo from "./logo_onimask.png";
 import GuessAdcGame from "./games/guess_adc/guess_adc";
 
 // Placeholdere pentru colegi
-import JocX from "./games/joc x/jocx";
+import GuessArtistsGame from "./games/guess_artists/guess_artists";
 import JocY from "./games/joc y/jocy";
 
 export default function App() {
@@ -20,7 +20,7 @@ export default function App() {
 
         {/* Jocuri */}
         <Route path="/games/guess_adc" element={<GuessAdcGame />} />
-        <Route path="/games/jocx" element={<JocX />} />
+        <Route path="/games/guess_artists" element={<GuessArtistsGame />} />
         <Route path="/games/jocy" element={<JocY />} />
 
         {/* 404 */}
@@ -59,11 +59,11 @@ function Home() {
             </p>
           </Link>
 
-          <Link className="gh-card gh-card--locked" to="/games/jocx">
-            <div className="gh-card-tag gh-card-tag--soon">Under Construction</div>
-            <div className="gh-card-thumb gh-card-thumb--x" />
-            <h3 className="gh-card-title">Game X</h3>
-            <p className="gh-card-desc">Coming from teammate #1.</p>
+          <Link className="gh-card" to="/games/guess_artists">
+            <div className="gh-card-tag">Available</div>
+            <div className="gh-card-thumb gh-card-thumb--artists" />
+            <h3 className="gh-card-title">Guess The Artists</h3>
+            <p className="gh-card-desc">See how educated you are in the ways of music</p>
           </Link>
 
           <Link className="gh-card gh-card--locked" to="/games/jocy">

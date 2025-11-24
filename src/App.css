@@ -161,8 +161,12 @@
   background-position: center;
 }
 
-.gh-card-thumb--x {
-  background-image: linear-gradient(135deg, #a855f7 0%, #ec4899 40%, #0b1324 100%);
+.gh-card-thumb--artists {
+  background-image: 
+    linear-gradient(135deg, rgba(15, 23, 42, 0.55), rgba(15, 23, 42, 0.25)),
+    url("./games/guess_artists/images/bg-artists.png");
+  background-size: cover;
+  background-position: center;
 }
 
 .gh-card-thumb--y {
