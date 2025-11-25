@@ -4,12 +4,12 @@ import "./App.css";
 
 import oniLogo from "./logo_onimask.png";
 
-// Jocul Guess_adc
+// Jocuri existente
 import GuessAdcGame from "./games/guess_adc/guess_adc";
-
-// Placeholdere pentru colegi
 import GuessArtistsGame from "./games/guess_artists/guess_artists";
-import JocY from "./games/joc y/jocy";
+
+// ⭐ Jocul tău adăugat
+import FlappyGame from "./games/flappy/flappy";
 
 export default function App() {
   return (
@@ -21,10 +21,15 @@ export default function App() {
         {/* Jocuri */}
         <Route path="/games/guess_adc" element={<GuessAdcGame />} />
         <Route path="/games/guess_artists" element={<GuessArtistsGame />} />
-        <Route path="/games/jocy" element={<JocY />} />
+
+        {/* ⭐ Ruta pentru jocul tău */}
+        <Route path="/games/flappy" element={<FlappyGame />} />
 
         {/* 404 */}
-        <Route path="*" element={<div className="gh-notfound">Page not found</div>} />
+        <Route
+          path="*"
+          element={<div className="gh-notfound">Page not found</div>}
+        />
       </Routes>
 
       <footer className="gh-footer">
@@ -54,7 +59,7 @@ function Home() {
             <div className="gh-card-tag">Available</div>
             <div className="gh-card-thumb gh-card-thumb--adc" />
             <h3 className="gh-card-title">Guess The ADC</h3>
-             <p className="gh-card-desc">
+            <p className="gh-card-desc">
               Like LoLdle, but only for bot lane enjoyers.
             </p>
           </Link>
@@ -63,14 +68,17 @@ function Home() {
             <div className="gh-card-tag">Available</div>
             <div className="gh-card-thumb gh-card-thumb--artists" />
             <h3 className="gh-card-title">Guess The Artists</h3>
-            <p className="gh-card-desc">See how educated you are in the ways of music</p>
+            <p className="gh-card-desc">
+              See how educated you are in the ways of music
+            </p>
           </Link>
 
-          <Link className="gh-card gh-card--locked" to="/games/jocy">
-            <div className="gh-card-tag gh-card-tag--soon">Under Construction</div>
+          {/* ⭐ Card adăugat pentru jocul Flappy */}
+          <Link className="gh-card" to="/games/flappy">
+            <div className="gh-card-tag">Available</div>
             <div className="gh-card-thumb gh-card-thumb--y" />
-            <h3 className="gh-card-title">Game Y</h3>
-            <p className="gh-card-desc">Coming from teammate #2.</p>
+            <h3 className="gh-card-title">Flappy</h3>
+            <p className="gh-card-desc">Try not to rage quit.</p>
           </Link>
         </div>
       </section>
